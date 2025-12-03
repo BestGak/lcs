@@ -232,7 +232,7 @@ body{
 		}
 
 	}
-	a{
+	a {
 		color: $white;
 		font-size: 20px;
 		font-style: normal;
@@ -242,11 +242,11 @@ body{
 			font-size: 24px;
 		}
 		transition: .3s linear;
-					&:hover{
-						color: $primary;
-					}
+		&:hover{
+			color: $primary;
+		}
 	}
-	span{
+	& span{
 		color: $secondary-900;
 		background-color: $secondary-700;
 		padding: 3px 6px;
@@ -260,7 +260,8 @@ body{
 		font-weight: 500;
 		line-height: 140%;
 		text-align: center;
-		span{
+		width: fit-content;
+		& span{
 			display: inline-block;
 			padding: 0;
 			width: 5px;

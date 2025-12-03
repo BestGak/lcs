@@ -333,6 +333,8 @@ body {
   font-weight: 500;
   line-height: 140%;
   text-align: center;
+  width: -moz-fit-content;
+  width: fit-content;
 }
 .btn-row span span {
   display: inline-block;
