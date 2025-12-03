@@ -2364,6 +2364,20 @@ body {
   }
 }
 
+.error {
+  padding: 120px 0;
+}
+.error__container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+}
+.error__container p {
+  margin-bottom: 16px;
+  color: #242424;
+}
+
 .footer {
   background-color: #0F0F0F;
   background-image: url(../images/pattern.png);
