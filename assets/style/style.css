@@ -1829,7 +1829,8 @@ body {
   margin: 0;
   border: none;
   border-radius: 4px;
-  margin-right: 12px;
+  margin-right: 5px;
+  transform: translate(0, 5px);
 }
 .contact form input[type=checkbox]:after {
   content: "";
@@ -2317,8 +2318,8 @@ body {
   padding: 32px;
   border-radius: 30px;
   background: #1B1B1B;
-  bottom: 8px;
-  left: 8px;
+  bottom: 10px;
+  left: 10px;
   z-index: 2;
 }
 @media screen and (min-width: 768px) {
@@ -2326,6 +2327,11 @@ body {
     max-width: 367px;
     bottom: 20px;
     left: 20px;
+  }
+}
+@media screen and (max-width: 767px) {
+  .faq__img__info {
+    width: calc(100% - 20px);
   }
 }
 .faq__img__info div span {
